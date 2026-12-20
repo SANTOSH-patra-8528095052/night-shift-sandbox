@@ -26,5 +26,9 @@ if (require.main === module) {
   void startServer({ port: Number(process.env.PORT ?? 3000) }).then(() => {
     // eslint-disable-next-line no-console
     console.log('Server started');
+  }).catch((err: unknown) => {
+    // eslint-disable-next-line no-console
+    console.error('Server failed to start', err);
+    process.exitCode = 1;
   });
 }
