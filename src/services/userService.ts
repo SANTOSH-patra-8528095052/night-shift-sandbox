@@ -1,5 +1,6 @@
 import { MemoryStore } from '../store/memoryStore';
 import type { TelemetryTracker } from '../telemetry/tracker';
+import type { Task } from './taskService';
 
 export type User = {
   id: string;
