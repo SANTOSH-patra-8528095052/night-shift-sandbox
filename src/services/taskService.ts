@@ -1,5 +1,6 @@
 import { MemoryStore } from '../store/memoryStore';
 import type { TelemetryTracker } from '../telemetry/tracker';
+import type { User } from './userService';
 
 export type TaskStatus = 'todo' | 'in_progress' | 'done';
 
