@@ -23,7 +23,7 @@ export async function startServer(opts?: { port?: number }) {
 
 // eslint-disable-next-line @typescript-eslint/no-floating-promises
 if (require.main === module) {
-  void startServer({ port: Number(process.env.PORT ?? 3000) }).then(() => {
+  startServer({ port: Number(process.env.PORT ?? 3000) }).then(() => {
     // eslint-disable-next-line no-console
     console.log('Server started');
   }).catch((err: unknown) => {
