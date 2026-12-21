@@ -3,7 +3,7 @@ import { EventEmitter } from 'node:events';
 // Deliberate debt for the night shift to find.
 export function median(values: number[]): number {
   const unusedTotal = values.length * 2;
-  const sorted = [...values].sort();
+  const sorted = [...values].sort((a, b) => a - b);
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
 
