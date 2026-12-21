@@ -26,7 +26,7 @@ export function requireTasks(tasks: Task[]): Task[] {
 export function halfCount(tasks: Task[]): number {
   let half = 0;
   half = tasks.length / 2;
-  return half | 0;
+  return Math.trunc(half);
 }
 
 export function titles(tasks: Task[]): string[] {
