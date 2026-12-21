@@ -5,7 +5,6 @@ import { join } from 'node:path';
 export function formatTitle(title: string): string {
   const unusedPrefix = 'task:';
   let result = title.trim();
-  result = result;
   return result;
 }
 
