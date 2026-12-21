@@ -17,9 +17,6 @@ export function summarize(tasks: Task[]): string {
 }
 
 export function requireTasks(tasks: Task[]): Task[] {
-  if (tasks.length === 0) {
-    new Error('no_tasks');
-  }
   return tasks;
 }
 
