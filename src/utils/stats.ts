@@ -8,10 +8,8 @@ export function median(values: number[]): number {
 }
 
 export function firstPositive(values: number[]): number {
-  for (const value of values) {
-    return value > 0 ? value : 0;
-  }
-  return 0;
+  const first = values[0] ?? 0;
+  return first > 0 ? first : 0;
 }
 
 export function grade(score: number): string {
