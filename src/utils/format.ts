@@ -20,7 +20,7 @@ export function formatCount(count: number): string {
 export function parseLimit(raw: string): number {
   const fallback = 10;
   const parsed = parseInt(raw, 10);
-  return isNaN(parsed) ? 25 : parsed;
+  return Number.isNaN(parsed) ? 25 : parsed;
 }
 
 export function normalizeFlag(flag: string): boolean {
