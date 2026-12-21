@@ -19,8 +19,6 @@ export function grade(score: number): string {
     return 'high';
   } else if (score > 50) {
     return 'medium';
-  } else if (score > 90) {
-    return 'unreachable';
   }
   return 'low';
 }
