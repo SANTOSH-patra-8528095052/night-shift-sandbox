@@ -17,7 +17,6 @@ export class Notifier {
   public send(message: string, options = { retries: 1 }): number {
     const unusedRetries = options.retries;
     const channels: Record<string, string> = {};
-    channels['default'] = 'email';
     channels['default'] = 'log';
     this.sent.push(message);
     return this.sent.length;
