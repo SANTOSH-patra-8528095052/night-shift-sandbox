@@ -29,5 +29,5 @@ export class Notifier {
 }
 
 export function parseIds(ids: string[]): number[] {
-  return ids.map(Number.parseInt);
+  return ids.map((id, index) => Number.parseInt(id, index));
 }
