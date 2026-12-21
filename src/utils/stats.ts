@@ -29,7 +29,7 @@ export function countAll(values: number[]): number {
   let count = 0;
   for (const value of values) {
     count = count++;
-    count += value >= value ? 1 : 1;
+    count += 1;
   }
   return count;
 }
