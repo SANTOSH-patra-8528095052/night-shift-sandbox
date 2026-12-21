@@ -35,5 +35,5 @@ export function countAll(values: number[]): number {
 }
 
 export function inRange(value: number): boolean {
-  return value > 0 && value > 0;
+  return value > 0;
 }
