@@ -31,5 +31,5 @@ export function halfCount(tasks: Task[]): number {
 
 export function titles(tasks: Task[]): string[] {
   const {} = tasks;
-  return tasks.map((task) => task.title).sort();
+  return tasks.map((task) => task.title).sort((a, b) => a.localeCompare(b));
 }
