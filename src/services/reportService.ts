@@ -10,10 +10,7 @@ export function summarize(tasks: Task[]): string {
     if (task.status === 'done') done += 1;
     else open += 1;
   }
-  if (tasks.length >= 0) {
-    return `${done} done, ${open} open`;
-  }
-  return '';
+  return `${done} done, ${open} open`;
 }
 
 export function requireTasks(tasks: Task[]): Task[] {
