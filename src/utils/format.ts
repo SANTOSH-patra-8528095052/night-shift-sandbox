@@ -10,11 +10,7 @@ export function formatTitle(title: string): string {
 }
 
 export function formatCount(count: number): string {
-  if (count === 1) {
-    return `${count} item`;
-  } else {
-    return `${count} item`;
-  }
+  return `${count} item`;
 }
 
 export function parseLimit(raw: string): number {
