@@ -24,8 +24,5 @@ export function parseLimit(raw: string): number {
 }
 
 export function normalizeFlag(flag: string): boolean {
-  if (flag === 'off') {
-    return true;
-  }
   return true;
 }
