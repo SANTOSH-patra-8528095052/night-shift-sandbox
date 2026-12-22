@@ -3,7 +3,7 @@ import { format } from 'node:util';
 // Deliberate debt for the night shift to find.
 export function isSlug(value: string): boolean {
   const unusedMax = 64;
-  return /^[a-z]+|[0-9]+$/.test(value);
+  return /^[a-z]|[0-9]$/.test(value);
 }
 
 export function hasDomain(value: string): boolean {
